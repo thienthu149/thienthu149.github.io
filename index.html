@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thien-Thu Truong</title>
+<meta name="claude:search" content="Personal portfolio website of Thien-Thu Truong, an informatics student at TUM. Visitors read about her work, hackathon awards, skills and languages, play a small piano, and copy her email address. Blush pink and cherry red, with an illustrated white cat sitting on the piano. Also: personal site, online CV, developer portfolio.">
+<meta name="description" content="Portfolio of Thien-Thu Truong, informatics student at TUM and software developer in Munich.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Yeseva+One&display=swap">
+<style>
+/* Colours: change them here. First value = light theme, second = dark theme */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1f0b15);--blush:light-dark(#fbdce2,#3b1527);--ink:light-dark(#3b1527,#fdeef1);--soft:light-dark(#7a4a5d,#d9aebb);--line:light-dark(#f0c3cd,#5a2a40);--red:light-dark(#c81e3f,#ff8fa3);--cherry:#c81e3f;--plum:#3b1527;--ease:cubic-bezier(.2,.8,.2,1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,50px)}h3{font-size:25px}p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(64px,9vw,120px) max(5vw,20px)}.in{max-width:1120px;margin:auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--blush);transition:box-shadow .4s}
+nav.on{box-shadow:0 1px 0 var(--line)}
+nav .in{display:flex;justify-content:space-between;align-items:center;height:60px;padding:0 max(0px,calc(20px - 5vw));margin:0 max(5vw,0px)}
+@media(min-width:1245px){nav .in{margin:auto}}
+nav b{font:400 21px "Yeseva One",Georgia,serif}nav b a{text-decoration:none}
+nav div div{display:flex;gap:clamp(2px,1.4vw,14px)}
+nav div div a{position:relative;padding:11px 8px;font-size:15px;font-weight:500;text-decoration:none}
+nav div div a::after{content:"";position:absolute;inset:auto 8px 7px;height:7px;background:radial-gradient(circle at 50% 50%,var(--red) 3px,#0000 3.5px) center/100% 7px no-repeat;transform:translateY(5px) scale(0);transition:transform .45s var(--ease)}
+nav a:hover::after,nav a.now::after{transform:translateY(5px) scale(1)}
+@media(max-width:560px){nav b{display:none}nav div div{width:100%;justify-content:space-between}nav div div a{padding-inline:4px}}
+</style>
+<nav id="nav"><div class="in"><b><a href="#top">Thien-Thu</a></b><div>
+<a href="#about">About</a><a href="#work">Work</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<style>
+#top{background:var(--blush);display:flex;flex-direction:column;min-height:min(calc(100svh - 60px),800px);overflow:clip}
+.hero{flex:1;width:100%;max-width:1160px;margin:auto;padding:28px 20px 0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:end}
+.say{align-self:center;padding-bottom:30px}
+h1{font-size:clamp(36px,6.4vw,74px)}
+h1 span{display:block;white-space:nowrap}
+#hi{display:grid;color:var(--red)}#hi i{grid-area:1/1;font-style:normal;opacity:0;transform:translateY(.5em) rotate(3deg);transition:opacity .5s,transform .7s var(--ease)}
+#hi i.on{opacity:1;transform:none}#hi i.off{opacity:0;transform:translateY(-.5em) rotate(-3deg)}
+.say p{font-size:19px;margin:20px 0 26px;max-width:32ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:0;border-radius:99px;background:var(--cherry);color:#fff;font:600 16px Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:transform .4s var(--ease),border-radius .4s var(--ease)}
+.btn:hover{transform:translateY(-3px) rotate(-1deg);border-radius:16px}.btn:active{transform:scale(.96)}
+.cat{display:block;width:min(100%,330px);margin:0 auto -5px;overflow:visible;position:relative;z-index:2}
+.tail{transform-origin:226px 296px;animation:tail 3.6s ease-in-out infinite alternate}
+.head{transform-origin:150px 165px;animation:nod 5s ease-in-out infinite alternate}
+.hop .head{animation:hop .35s var(--ease)}
+.lids{transform-origin:150px 104px;animation:blink 4.6s infinite}
+@keyframes tail{from{transform:rotate(-7deg)}to{transform:rotate(12deg)}}
+@keyframes nod{from{transform:rotate(-2deg)}to{transform:rotate(3deg)}}
+@keyframes hop{40%{transform:translateY(-9px) rotate(-5deg)}}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.wood{height:54px;background:var(--cherry);border-top:7px solid #e0506a;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px}
+#keys{position:relative;display:flex;height:clamp(110px,17vh,160px);background:var(--plum);touch-action:manipulation}
+#keys button{border:0;padding:0;cursor:pointer;transform-origin:top;transition:transform .16s,background .3s}
+.w{flex:1;background:#fff;margin-right:2px;border-radius:0 0 9px 9px!important;box-shadow:inset 0 -9px 0 #f0d3da}
+.k{position:absolute;top:0;height:60%;background:#3b1527;border-radius:0 0 7px 7px!important;box-shadow:inset 0 -7px 0 #64304a}
+#keys button:hover{background:#ffe9ed}#keys .k:hover{background:#5a2440}
+#keys .dn{transform:scaleY(.95);background:#ffb3c1!important}
+#keys button:focus-visible{outline-offset:-6px;z-index:3}
+.note{position:absolute;bottom:100%;z-index:4;color:var(--red);font-size:30px;line-height:1;pointer-events:none;animation:up 1.5s var(--ease) forwards}
+@keyframes up{0%{opacity:0;transform:translateY(40px) scale(.4)}25%{opacity:1}100%{opacity:0;transform:translate(var(--x),-190px) rotate(var(--r))}}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.cat{width:210px;margin-right:12px}.say{padding-bottom:0}}
+</style>
+<header id="top">
+<div class="hero">
+<div class="say">
+<h1 aria-label="Hi, I'm Thien-Thu"><span id="hi" aria-hidden="true"><i class="on">Hi,</i><i>Hallo,</i><i lang="vi">Xin chào,</i><i lang="fr">Bonjour,</i><i lang="zh">你好,</i></span><span aria-hidden="true">I’m Thien-Thu</span></h1>
+<p>Informatics student at TUM in Munich. I build apps, automate workflows and play the piano.</p>
+<a class="btn" href="#work">See my work</a>
+</div>
+<svg class="cat" id="cat" viewBox="0 0 300 320" role="img" aria-label="A white cat with a red bow sitting on a piano">
+<defs><clipPath id="cb"><path d="M150 130C95 130 62 220 62 290c0 22 18 30 88 30s88-8 88-30c0-70-33-160-88-160Z"/></clipPath><clipPath id="ch"><ellipse cx="150" cy="100" rx="90" ry="72"/></clipPath></defs>
+<path class="tail" d="M218 300C272 304 292 330 270 366" fill="none" stroke="#fff" stroke-width="23" stroke-linecap="round"/>
+<g clip-path="url(#cb)"><path d="M50 120h200v210H50Z" fill="#fff"/><path d="M190 120c30 60 26 150-4 210h70V120Z" fill="#efc9d4"/></g>
+<path d="M98 316c-2-24 46-24 46 0ZM156 316c0-24 48-24 46 0Z" fill="#fff" stroke="#e9c5cf" stroke-width="3"/>
+<g class="head">
+<path d="M66 84 68 14q2-12 13-5l58 38Z" fill="#fff"/><path d="M234 84 232 14q-2-12-13-5l-58 38Z" fill="#efc9d4"/>
+<path d="M80 62 81 30l27 20ZM220 62l-1-32-27 20Z" fill="#f59db0"/>
+<ellipse cx="150" cy="100" rx="90" ry="72" fill="#fff"/><path clip-path="url(#ch)" d="M212 20c26 60 16 120-30 160h70V20Z" fill="#efc9d4"/>
+<g id="face"><g class="lids"><ellipse cx="112" cy="104" rx="12" ry="15" fill="#3b1527"/><ellipse cx="188" cy="104" rx="12" ry="15" fill="#3b1527"/><circle cx="116" cy="98" r="4.5" fill="#fff"/><circle cx="192" cy="98" r="4.5" fill="#fff"/></g>
+<ellipse cx="90" cy="128" rx="14" ry="8" fill="#fbc3ce"/><ellipse cx="210" cy="128" rx="14" ry="8" fill="#f7b3c1"/>
+<path d="M143 120h14q0 9-7 9t-7-9Z" fill="#c81e3f"/><path d="M137 134q7 8 13-3 6 11 13 3" fill="none" stroke="#3b1527" stroke-width="3" stroke-linecap="round"/></g>
+</g>
+<g fill="#c81e3f"><path d="M150 180c-18-20-44-20-42-2s24 20 42 2ZM150 180c18-20 44-20 42-2s-24 20-42 2Z"/><circle cx="150" cy="180" r="9" fill="#9c122d"/></g>
+</svg>
+</div>
+<div class="wood">Go on, play something</div>
+<div id="keys" role="group" aria-label="Playable piano, use arrow keys to move"></div>
+</header>
+
+<style>
+#about .in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(32px,7vw,96px);align-items:center}
+.pic{position:relative;max-width:300px;transition:transform .7s var(--ease)}
+.pic::before{content:"";position:absolute;inset:14px -14px -14px 14px;background:var(--cherry);border-radius:150px 150px 26px 26px;transition:transform .7s var(--ease)}
+.pic:hover{transform:rotate(-2deg)}.pic:hover::before{transform:translate(8px,8px) rotate(5deg)}
+.pic img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:150px 150px 26px 26px}
+#about p{margin-top:18px}
+.lang{list-style:none;margin:0 auto;padding:0;max-width:1120px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(48px,7vw,80px)}
+.lang li{border-top:2px solid var(--line);padding-top:14px;transition:border-color .4s,transform .5s var(--ease)}
+.lang li:hover{border-color:var(--red);transform:translateY(-5px)}
+.lang b{display:block;font:400 25px/1.2 "Yeseva One",Georgia,serif}.lang span{color:var(--soft);font-size:15px}
+@media(max-width:640px){#about .in{grid-template-columns:minmax(0,1fr)}.pic{width:220px}.lang{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}}
+</style>
+<section id="about" class="band">
+<div class="in">
+<div class="pic rise"><img src="photo.jpg" width="640" height="800" alt="Portrait of Thien-Thu Truong"></div>
+<div class="rise"><h2>Nice to meet you</h2>
+<p>I’m studying for a B.Sc. in Informatics with a minor in Business at the Technical University of Munich. So far I’ve built an iOS app with a student team, brought AI into everyday IT workflows and won three hackathon awards.</p>
+<p>In January 2027 I’m joining BMW as a software development intern. I’m also curious about cybersecurity, thanks to my university courses and solving CTF challenges in Python.</p>
+<p>Away from the keyboard I’m usually at another one: I play piano, guitar and trumpet, sing, dance and read.</p></div>
+</div>
+<ul class="lang rise"><li><b>Hallo</b><span>German, native</span></li><li><b lang="vi">Xin chào</b><span>Vietnamese, native</span></li><li><b>Hello</b><span>English, C1</span></li><li><b lang="fr">Bonjour</b><span>French, B1</span></li><li><b lang="zh">你好</b><span>Chinese, A1</span></li></ul>
+</section>
+
+<style>
+#work{background:var(--blush)}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(28px,6vw,80px);align-items:center;margin:36px 0 clamp(48px,7vw,84px)}
+.feat h3{font-size:clamp(27px,3.6vw,36px)}.meta{color:var(--soft);margin:8px 0 16px}
+.feat ul,.job ul{margin:16px 0 0;padding:0;list-style:none}.feat li,.job li{padding:5px 0 5px 24px;position:relative}
+.feat li::before,.job li::before{content:"";position:absolute;left:2px;top:14px;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.phone{display:block;width:min(100%,250px);margin:auto;overflow:visible;transform:rotate(5deg);transition:transform .8s var(--ease)}.phone:hover{transform:none}
+.scan{animation:scan 2.6s ease-in-out infinite alternate}@keyframes scan{to{transform:translateY(124px)}}
+.box{animation:bob 2.6s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-9px)}}
+figure{margin:0}figcaption{text-align:center;color:var(--soft);font-size:14px;margin-top:18px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:28px 0;border-top:2px solid var(--line);transition:padding .5s var(--ease)}
+.job:hover{padding-left:14px}.job>span{color:var(--soft);padding-top:4px}.job .meta{margin:4px 0 0}
+@media(max-width:700px){.feat,.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work" class="band"><div class="in">
+<h2 class="rise">What I’ve worked on</h2>
+<div class="feat">
+<div class="rise"><h3>A marketplace app for iPhone</h3><p class="meta">iPraktikum at TUM, in cooperation with eBay. April to July 2026</p>
+<p>Our student team built a native iOS app for buyers and sellers, where parcels are dropped off and picked up with a QR code.</p>
+<ul><li>Written in Swift 6 and SwiftUI</li><li>Shared design system with reusable components and dark mode</li><li>Feature branches, peer code reviews and TestFlight builds</li></ul></div>
+<figure class="rise"><svg class="phone" viewBox="0 0 250 470" role="img" aria-label="Drawing of a phone showing a QR code for parcel pickup">
+<rect x="12" y="14" width="238" height="458" rx="40" fill="#3b1527" opacity=".16"/><rect width="238" height="460" rx="40" fill="#3b1527"/><rect x="9" y="9" width="220" height="442" rx="32" fill="#fff"/><rect x="84" y="20" width="70" height="19" rx="10" fill="#3b1527"/>
+<text x="119" y="78" text-anchor="middle" font-family="Yeseva One,Georgia,serif" font-size="20" fill="#3b1527">Ready for pickup</text>
+<rect x="38" y="98" width="162" height="162" rx="20" fill="#fbdce2"/><g id="qr" fill="#3b1527"></g>
+<rect class="scan" x="46" y="114" width="146" height="5" rx="2.5" fill="#c81e3f"/>
+<ellipse cx="119" cy="380" rx="52" ry="7" fill="#efc9d4"/>
+<g class="box"><path d="M72 306h94v66q0 6-6 6H78q-6 0-6-6Z" fill="#e58a9b"/><path d="M136 306h30v66q0 6-6 6h-24Z" fill="#d4708a"/><path d="M66 290h106v20H66Z" fill="#f2a5b3"/><path d="M110 290h18v44l-9-7-9 7Z" fill="#c81e3f"/></g>
+<rect x="38" y="400" width="162" height="34" rx="17" fill="#c81e3f"/><text x="119" y="422" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="600" font-size="14" fill="#fff">Show code</text>
+</svg><figcaption>Illustration, not a screenshot</figcaption></figure>
+</div>
+<article class="job rise"><span>January to June 2027</span><div><h3>Software development intern</h3><p class="meta">BMW, Innovation and Digitalization</p></div></article>
+<article class="job rise"><span>April to December 2026</span><div><h3>Junior Professional</h3><p class="meta">TNG Technology Consulting</p><ul><li>Integrated in-house AI into recurring IT workflows</li><li>Set up automated ordering processes</li><li>Advised internal departments on technical questions and provided IT support</li></ul></div></article>
+<article class="job rise"><span>Since October 2024</span><div><h3>B.Sc. Informatics, Minor in Business</h3><p class="meta">Technical University of Munich, expected graduation 2028</p></div></article>
+</div></section>
+
+<style>
+#awards{background:var(--cherry);color:#fff;position:relative}
+#awards::before,#awards::after{content:"";position:absolute;left:0;right:0;height:16px;background:radial-gradient(circle at 16px 0,var(--blush) 15.5px,#0000 16px) 0 0/32px 16px repeat-x}
+#awards::before{top:-1px}#awards::after{bottom:-1px;transform:scaleY(-1)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,80px);margin-top:44px}
+.win{display:grid;grid-template-columns:132px minmax(0,1fr);gap:26px;align-items:center}.win p{margin-top:8px}
+.win svg{width:100%;overflow:visible}.ros{transform-origin:66px 62px;transition:transform 1.2s var(--ease)}.win:hover .ros{transform:rotate(180deg)}
+.rib{transform-origin:66px 80px;transition:transform .7s var(--ease)}.win:hover .rib{transform:scaleY(1.12)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.win{grid-template-columns:96px minmax(0,1fr);gap:18px}}
+</style>
+<section id="awards" class="band"><div class="in"><h2 class="rise">Three awards at two hackathons</h2><div class="two">
+<article class="win rise"><svg viewBox="0 0 132 170" aria-hidden="true"><g class="rib"><path d="M42 90 26 164l22-12 16 16 6-70Z" fill="#f59db0"/><path d="M90 90l16 74-22-12-16 16-6-70Z" fill="#fbc3ce"/></g><g class="ros" fill="#fbdce2"></g><circle cx="66" cy="62" r="40" fill="#fff"/><text x="66" y="74" text-anchor="middle" font-family="Yeseva One,Georgia,serif" font-size="34" fill="#c81e3f">2nd</text></svg>
+<div><h3>M-Radl</h3><p>hackaTUM 2025. Second place in the City of Munich challenge, and winner of the Popularity Vote.</p></div></article>
+<article class="win rise"><svg viewBox="0 0 132 170" aria-hidden="true"><g class="rib"><path d="M42 90 26 164l22-12 16 16 6-70Z" fill="#f59db0"/><path d="M90 90l16 74-22-12-16 16-6-70Z" fill="#fbc3ce"/></g><g class="ros" fill="#fbdce2"></g><circle cx="66" cy="62" r="40" fill="#fff"/><text x="66" y="74" text-anchor="middle" font-family="Yeseva One,Georgia,serif" font-size="34" fill="#c81e3f">2nd</text></svg>
+<div><h3>C-Mats</h3><p>TUM.ai x Anthropic Hackathon 2025. Second place in the Comstruct track.</p></div></article>
+</div></div></section>
+
+<style>
+#skills{background:var(--blush)}
+dl{margin:40px 0 0}dl div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 32px;padding:24px 0;border-top:2px solid var(--line)}
+dt{color:var(--soft);padding-top:8px}dd{margin:0;display:flex;flex-wrap:wrap;gap:6px 30px;font:400 clamp(25px,3.6vw,38px)/1.25 "Yeseva One",Georgia,serif}
+dd span{display:inline-block;transition:transform .45s var(--ease),color .3s}dd span:hover{color:var(--red);transform:translateY(-6px) rotate(-3deg)}
+dd small{font:500 15px Figtree,sans-serif;color:var(--red);margin-left:8px}
+@media(max-width:700px){dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills" class="band"><div class="in"><h2 class="rise">What I work with</h2><dl>
+<div class="rise"><dt>Programming</dt><dd><span>Java<small>strongest</small></span><span>Python</span><span>JavaScript</span><span>Swift</span><span>C/C++</span></dd></div>
+<div class="rise"><dt>Frameworks and tools</dt><dd><span>SwiftUI</span><span>React</span><span>Git</span><span>GitLab</span><span>Xcode</span></dd></div>
+</dl></div></section>
+
+<style>
+#contact{background:var(--plum);color:#fff;padding-bottom:0;text-align:center;overflow:clip}
+:root[data-theme=dark] #contact{background:#1f0b15}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #contact{background:#1f0b15}}
+#contact p{margin:16px auto 28px;color:#f3c9d3}
+.mail{display:block;width:fit-content;max-width:100%;margin:0 auto 26px;font:400 clamp(22px,5vw,46px)/1.2 "Yeseva One",Georgia,serif;text-decoration:none;background:linear-gradient(#ff8fa3,#ff8fa3) 0 100%/0 3px no-repeat;padding-bottom:6px;transition:background-size .6s var(--ease)}.mail:hover{background-size:100% 3px}
+.peek{display:block;width:220px;height:122px;margin:52px auto 0;overflow:hidden}.peek #pk{transition:transform .8s var(--ease);transform:translateY(34px)}#contact:hover .peek #pk{transform:translateY(6px)}
+footer{background:var(--cherry);color:#fff;padding:18px 20px;font-size:15px;text-align:center}
+</style>
+<section id="contact" class="band"><h2 class="rise">Let’s say hello</h2><p>I’d love to hear about projects, ideas and working student roles.</p>
+<a class="mail" id="mail" href="mailto:thienthutruong@gmx.de">thienthutruong@gmx.de</a>
+<button class="btn" id="copy" type="button" aria-live="polite">Copy email address</button>
+<svg class="peek" viewBox="0 0 300 166" aria-hidden="true"><g id="pk"></g></svg></section>
+<footer>Thien-Thu Truong, Munich</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Greeting that cycles through five languages
+const his=$$('#hi i');let g=0;
+if(!calm)setInterval(()=>{his.forEach(e=>e.classList.remove('off'));his[g].className='off';g=(g+1)%his.length;his[g].className='on'},2600);
+
+// Piano
+const keys=$('#keys'),cat=$('#cat'),names=['C','D','E','F','G','A','B'],semi=[0,2,4,5,7,9,11],small=matchMedia('(max-width:640px)');let ac;
+const show=b=>{b.classList.add('dn');setTimeout(()=>b.classList.remove('dn'),170);if(calm)return;
+ const n=document.createElement('span');n.className='note';n.textContent=Math.random()<.5?'♪':'♫';n.style.left=b.offsetLeft+b.offsetWidth/2-10+'px';n.style.setProperty('--x',(Math.random()*60-30)+'px');n.style.setProperty('--r',(Math.random()*40-20)+'deg');keys.append(n);setTimeout(()=>n.remove(),1500);
+ cat.classList.remove('hop');void cat.getBoundingClientRect();cat.classList.add('hop');setTimeout(()=>cat.classList.remove('hop'),350)};
+const sound=s=>{try{ac??=new AudioContext();ac.resume();const t=ac.currentTime,f=261.63*2**(s/12);[[1,.2],[2,.06],[3,.025]].forEach(([m,v])=>{const o=ac.createOscillator(),a=ac.createGain();o.type='sine';o.frequency.value=f*m;a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(v,t+.008);a.gain.exponentialRampToValueAtTime(.0001,t+1.4/m);o.connect(a).connect(ac.destination);o.start(t);o.stop(t+1.5)})}catch{}};
+const build=()=>{const n=small.matches?8:14;let h='',k='';
+ for(let i=0;i<n;i++){const s=semi[i%7]+12*(i/7|0);h+=`<button type="button" class="w" data-s="${s}" tabindex="${i?-1:0}" aria-label="Play ${names[i%7]}"></button>`;
+  if(![2,6].includes(i%7)&&i<n-1)k+=`<button type="button" class="k" data-s="${s+1}" tabindex="-1" aria-label="Play ${names[i%7]} sharp" style="left:${(i+.71)*100/n}%;width:${58/n}%"></button>`}
+ keys.innerHTML=h+k};
+build();small.addEventListener('change',build);
+keys.addEventListener('click',e=>{const b=e.target.closest('button');if(b){sound(+b.dataset.s);show(b)}});
+keys.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();const l=[...keys.querySelectorAll('button')].sort((a,b)=>a.dataset.s-b.dataset.s);l[(l.indexOf(document.activeElement)+d+l.length)%l.length].focus()});
+if(!calm)$$('.w').forEach((b,i)=>setTimeout(()=>show(b),700+i*90));
+
+// The cat watches the pointer
+if(!calm)addEventListener('pointermove',e=>{const r=cat.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/3,d=Math.hypot(x,y)||1,m=Math.min(9,d/25);$('#face').style.transform=`translate(${x/d*m}px,${y/d*m*.7}px)`},{passive:true});
+$('#face').style.transition='transform .25s ease-out';
+
+// Small drawings
+$$('.ros').forEach(r=>r.innerHTML=Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return`<circle cx="${66+42*Math.cos(a)}" cy="${62+42*Math.sin(a)}" r="14"/>`}).join(''));
+let q='',seed=7;const eye=(x,y)=>[[0,0],[14,0],[0,14]].some(([a,b])=>x>=a&&x<a+7&&y>=b&&y<b+7);
+for(let y=0;y<21;y++)for(let x=0;x<21;x++){seed=(seed*1103515245+12345)%2147483648;if(!eye(x,y)&&!(x==7&&(y<8||y>12))&&seed/2147483648>.52)q+=`<rect x="${56+x*6}" y="${116+y*6}" width="6.2" height="6.2"/>`}
+[[0,0],[14,0],[0,14]].forEach(([a,b])=>q+=`<rect x="${59+a*6}" y="${119+b*6}" width="36" height="36" rx="7" fill="none" stroke="#3b1527" stroke-width="6"/><rect x="${68+a*6}" y="${128+b*6}" width="18" height="18" rx="4"/>`);
+$('#qr').innerHTML=q;
+const hd=$('.head').cloneNode(true);hd.querySelectorAll('[id]').forEach(e=>{e.removeAttribute('id');e.removeAttribute('style')});$('#pk').append(hd);
+
+// Sections rise softly the first time they come into view
+if(!calm){const rise=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;rise.unobserve(e.target);if(e.boundingClientRect.top>innerHeight*.5)e.target.animate([{opacity:0,translate:'0 46px'},{opacity:1,translate:'0 0'}],{duration:900,easing:'cubic-bezier(.2,.8,.2,1)'})}));$$('.rise').forEach(e=>rise.observe(e))}
+
+// Navigation dot
+const links=$$('nav div div a'),secs=links.map(a=>$(a.hash));
+const mark=()=>{$('#nav').classList.toggle('on',scrollY>8);let c=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)c=i});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)c=secs.length-1;links.forEach((a,i)=>a.classList.toggle('now',i==c))};
+addEventListener('scroll',mark,{passive:true});mark();
+
+$('#copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('thienthutruong@gmx.de');b.textContent='Copied, talk soon!'}catch{getSelection().selectAllChildren($('#mail'));b.textContent='Selected, now copy it'}setTimeout(()=>b.textContent='Copy email address',2400)});
+}
+</script>
+</body>
+</html>
