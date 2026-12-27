@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Thien-Thu Truong</title>
-<meta name="claude:search" content="Personal portfolio website of Thien-Thu Truong, an informatics student at TUM. Visitors read about her work, hackathon awards, skills and languages, play a small piano, and copy her email address. Blush pink and cherry red, with an illustrated white cat sitting on the piano. Also: personal site, online CV, developer portfolio.">
+<meta name="claude:search" content="Personal portfolio website of Thien-Thu Truong, an informatics student at TUM. Visitors read about her work, including a restaurant ordering website and an iOS app, her hackathon awards, skills and languages, play a small piano, and copy her email address. Blush pink and cherry red, with an illustrated white cat sitting on the piano. Also: personal site, online CV, developer portfolio.">
 <meta name="description" content="Portfolio of Thien-Thu Truong, informatics student at TUM and software developer in Munich.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Yeseva+One&display=swap">
@@ -74,8 +74,8 @@ h1 span{display:block;white-space:nowrap}
 <header id="top">
 <div class="hero">
 <div class="say">
-<h1 aria-label="Hi, I'm Thien-Thu"><span id="hi" aria-hidden="true"><i class="on">Hi,</i><i>Hallo,</i><i lang="vi">Xin chào,</i><i lang="fr">Bonjour,</i><i lang="zh">你好,</i></span><span aria-hidden="true">I’m Thien-Thu</span></h1>
-<p>Informatics student at TUM in Munich. I build apps, automate workflows and play the piano.</p>
+<h1 aria-label="Hi, I'm Thien-Thu"><span id="hi" aria-hidden="true"><i class="on">Hi,</i><i>Hallo,</i><i lang="vi">Xin chào,</i><i lang="fr">Bonjour,</i><i lang="zh">你好,</i><i lang="ko">안녕하세요,</i></span><span aria-hidden="true">I’m Thien-Thu</span></h1>
+<p>Informatics student at TUM in Munich. I build websites and apps, automate workflows and play the piano.</p>
 <a class="btn" href="#work">See my work</a>
 </div>
 <svg class="cat" id="cat" viewBox="0 0 300 320" role="img" aria-label="A white cat with a red bow sitting on a piano">
@@ -105,21 +105,22 @@ h1 span{display:block;white-space:nowrap}
 .pic:hover{transform:rotate(-2deg)}.pic:hover::before{transform:translate(8px,8px) rotate(5deg)}
 .pic img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:150px 150px 26px 26px}
 #about p{margin-top:18px}
-.lang{list-style:none;margin:0 auto;padding:0;max-width:1120px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:clamp(48px,7vw,80px)}
+.lang{list-style:none;margin:0 auto;padding:0;max-width:1120px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:clamp(48px,7vw,80px)}
 .lang li{border-top:2px solid var(--line);padding-top:14px;transition:border-color .4s,transform .5s var(--ease)}
 .lang li:hover{border-color:var(--red);transform:translateY(-5px)}
 .lang b{display:block;font:400 25px/1.2 "Yeseva One",Georgia,serif}.lang span{color:var(--soft);font-size:15px}
+@media(max-width:900px){.lang{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px}}
 @media(max-width:640px){#about .in{grid-template-columns:minmax(0,1fr)}.pic{width:220px}.lang{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}}
 </style>
 <section id="about" class="band">
 <div class="in">
 <div class="pic rise"><img src="photo.jpg" width="640" height="800" alt="Portrait of Thien-Thu Truong"></div>
 <div class="rise"><h2>Nice to meet you</h2>
-<p>I’m studying for a B.Sc. in Informatics with a minor in Business at the Technical University of Munich. So far I’ve built an iOS app with a student team, brought AI into everyday IT workflows and won three hackathon awards.</p>
+<p>I’m studying for a B.Sc. in Informatics with a minor in Business at the Technical University of Munich. So far I’ve built an online ordering website for a restaurant on my own, developed an iOS app with a student team, brought AI into everyday IT workflows and won three hackathon awards.</p>
 <p>In January 2027 I’m joining BMW as a software development intern. I’m also curious about cybersecurity, thanks to my university courses and solving CTF challenges in Python.</p>
 <p>Away from the keyboard I’m usually at another one: I play piano, guitar and trumpet, sing, dance and read.</p></div>
 </div>
-<ul class="lang rise"><li><b>Hallo</b><span>German, native</span></li><li><b lang="vi">Xin chào</b><span>Vietnamese, native</span></li><li><b>Hello</b><span>English, C1</span></li><li><b lang="fr">Bonjour</b><span>French, B1</span></li><li><b lang="zh">你好</b><span>Chinese, A1</span></li></ul>
+<ul class="lang rise"><li><b>Hallo</b><span>German, native</span></li><li><b lang="vi">Xin chào</b><span>Vietnamese, native</span></li><li><b>Hello</b><span>English, C1</span></li><li><b lang="fr">Bonjour</b><span>French, B1</span></li><li><b lang="zh">你好</b><span>Chinese, A1</span></li><li><b lang="ko">안녕하세요</b><span>Korean, A1</span></li></ul>
 </section>
 
 <style>
@@ -134,10 +135,38 @@ h1 span{display:block;white-space:nowrap}
 figure{margin:0}figcaption{text-align:center;color:var(--soft);font-size:14px;margin-top:18px}
 .job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:28px 0;border-top:2px solid var(--line);transition:padding .5s var(--ease)}
 .job:hover{padding-left:14px}.job>span{color:var(--soft);padding-top:4px}.job .meta{margin:4px 0 0}
-@media(max-width:700px){.feat,.job{grid-template-columns:minmax(0,1fr)}}
+.feat.flip{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.feat.flip figure{order:-1}
+.shop{display:block;width:100%;overflow:visible;transform:rotate(-3deg);transition:transform .8s var(--ease)}.shop:hover{transform:none}
+.steam path{animation:steam 2.8s ease-in-out infinite alternate}.steam path:nth-child(2){animation-delay:-1.4s}@keyframes steam{from{opacity:.25;transform:translateY(5px)}to{opacity:.95;transform:translateY(-6px)}}
+.badge{transform-box:fill-box;transform-origin:center;animation:pop 2.8s var(--ease) infinite}@keyframes pop{0%,70%,100%{transform:scale(1)}80%{transform:scale(1.3)}}
+.go{display:inline-block;margin-top:20px;font-weight:600;color:var(--red);text-underline-offset:5px;padding:8px 0}
+@media(max-width:700px){.feat,.feat.flip,.job{grid-template-columns:minmax(0,1fr)}.feat.flip figure{order:0}}
 </style>
 <section id="work" class="band"><div class="in">
 <h2 class="rise">What I’ve worked on</h2>
+<div class="feat flip">
+<div class="rise"><h3>Online ordering for a restaurant</h3><p class="meta">Little Dragon Asia Bistro, Munich. Solo project, 2026</p>
+<p>I designed and built a live website where guests browse the menu, order for pickup or delivery and follow their order status.</p>
+<ul><li>Admin dashboard for the menu, orders, opening times and delivery areas</li><li>Prices and order rules checked on the server and in the database</li><li>Automated order emails for the restaurant and its guests</li><li>Next.js, React, TypeScript, Supabase (PostgreSQL), Tailwind CSS and Vercel</li></ul>
+<a class="go" href="https://littledragon-asia.de" target="_blank" rel="noopener">Visit littledragon-asia.de</a></div>
+<figure class="rise"><svg class="shop" viewBox="0 0 460 320" role="img" aria-label="Drawing of a restaurant website with a noodle soup and a shopping cart">
+<rect x="12" y="14" width="448" height="306" rx="22" fill="#3b1527" opacity=".16"/><rect width="448" height="306" rx="22" fill="#fff"/><path d="M0 40V22Q0 0 22 0h404q22 0 22 22v18Z" fill="#64304a"/><circle cx="24" cy="20" r="5" fill="#f59db0"/><circle cx="42" cy="20" r="5" fill="#fbdce2"/><circle cx="60" cy="20" r="5" fill="#fff"/>
+<path d="M0 40h226v266H22Q0 306 0 284Z" fill="#c81e3f"/>
+<ellipse cx="113" cy="262" rx="78" ry="9" fill="#9c122d"/>
+<g class="steam" fill="none" stroke="#fbdce2" stroke-width="5" stroke-linecap="round"><path d="M88 120q-12-14 0-27t0-26"/><path d="M116 114q-12-14 0-27t0-26"/><path d="M144 120q-12-14 0-27t0-26"/></g>
+<path d="M150 168 212 92M162 172l58-70" stroke="#f2a5b3" stroke-width="6" stroke-linecap="round"/>
+<path d="M28 172h170c0 50-30 88-85 88s-85-38-85-88Z" fill="#fff"/><path d="M150 172h48c0 50-30 88-85 88 30-10 40-50 37-88Z" fill="#efc9d4"/>
+<ellipse cx="113" cy="172" rx="85" ry="21" fill="#fbdce2"/><ellipse cx="113" cy="173" rx="74" ry="16" fill="#e58a9b"/>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M52 174q18-12 34 0t34 0"/><path d="M66 181q18-10 34 0t30 0"/></g>
+<ellipse cx="146" cy="170" rx="18" ry="9" fill="#fff"/><ellipse cx="146" cy="170" rx="8" ry="4.5" fill="#f2b544"/><path d="M92 165q8-8 16 0M106 162q8-8 15 1" stroke="#4f9d69" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="250" y="84" font-family="Yeseva One,Georgia,serif" font-size="25" fill="#3b1527">Today’s menu</text>
+<g font-family="Figtree,sans-serif" font-size="16" fill="#3b1527"><text x="250" y="126">Phở</text><text x="250" y="168">Maki</text><text x="250" y="210">Wok dishes</text></g>
+<path d="M250 140h170M250 182h170M250 224h170" stroke="#f0c3cd" stroke-width="2"/>
+<g fill="#fbdce2"><circle cx="409" cy="120" r="12"/><circle cx="409" cy="162" r="12"/><circle cx="409" cy="204" r="12"/></g><path d="M403 120h12M409 114v12M403 162h12M409 156v12M403 204h12M409 198v12" stroke="#c81e3f" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="250" y="244" width="170" height="38" rx="19" fill="#c81e3f"/><text x="335" y="268" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="600" font-size="15" fill="#fff">Order now</text>
+<g class="badge"><circle cx="418" cy="246" r="13" fill="#3b1527"/><text x="418" y="251" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="600" font-size="14" fill="#fff">3</text></g>
+</svg><figcaption>Illustration, not a screenshot</figcaption></figure>
+</div>
 <div class="feat">
 <div class="rise"><h3>A marketplace app for iPhone</h3><p class="meta">iPraktikum at TUM, in cooperation with eBay. April to July 2026</p>
 <p>Our student team built a native iOS app for buyers and sellers, where parcels are dropped off and picked up with a QR code.</p>
@@ -183,8 +212,8 @@ dd small{font:500 15px Figtree,sans-serif;color:var(--red);margin-left:8px}
 @media(max-width:700px){dl div{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="skills" class="band"><div class="in"><h2 class="rise">What I work with</h2><dl>
-<div class="rise"><dt>Programming</dt><dd><span>Java<small>strongest</small></span><span>Python</span><span>JavaScript</span><span>Swift</span><span>C/C++</span></dd></div>
-<div class="rise"><dt>Frameworks and tools</dt><dd><span>SwiftUI</span><span>React</span><span>Git</span><span>GitLab</span><span>Xcode</span></dd></div>
+<div class="rise"><dt>Programming</dt><dd><span>Java<small>strongest</small></span><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Swift</span><span>C/C++</span></dd></div>
+<div class="rise"><dt>Frameworks and tools</dt><dd><span>React</span><span>Next.js</span><span>Supabase</span><span>PostgreSQL</span><span>Tailwind CSS</span><span>SwiftUI</span><span>Git</span><span>GitLab</span><span>Xcode</span></dd></div>
 </dl></div></section>
 
 <style>
@@ -199,13 +228,13 @@ footer{background:var(--cherry);color:#fff;padding:18px 20px;font-size:15px;text
 <a class="mail" id="mail" href="mailto:thienthutruong@gmx.de">thienthutruong@gmx.de</a>
 <button class="btn" id="copy" type="button" aria-live="polite">Copy email address</button>
 <svg class="peek" viewBox="0 0 300 166" aria-hidden="true"><g id="pk"></g></svg></section>
-<footer>Thien-Thu Truong, Munich</footer>
+<footer>Thien-Thu Truong, Munich &nbsp;·&nbsp; <a href="https://github.com/thienthu149" target="_blank" rel="noopener">GitHub</a></footer>
 
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-// Greeting that cycles through five languages
+// Greeting that cycles through six languages
 const his=$$('#hi i');let g=0;
 if(!calm)setInterval(()=>{his.forEach(e=>e.classList.remove('off'));his[g].className='off';g=(g+1)%his.length;his[g].className='on'},2600);
 
